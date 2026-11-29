@@ -2,7 +2,8 @@ name: Build RustBuild
 
 on:
   push:
-    branches: [ main ]
+    branches:
+      - main
   workflow_dispatch:
 
 jobs:
@@ -19,13 +20,10 @@ jobs:
           distribution: temurin
           java-version: '8'
 
-      - name: Set up Gradle 4.9
+      - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '4.9'
-
-      - name: Prepare Forge workspace
-        run: gradle setupDecompWorkspace --no-daemon
 
       - name: Build mod
         run: gradle build --no-daemon
