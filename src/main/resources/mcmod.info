@@ -1,0 +1,1 @@
+[{"modid":"rustbuild","name":"Rust Building","description":"Rust-inspired building prototype","version":"${version}","mcversion":"${mcversion}","authorList":["RustBuild"],"dependencies":[]}]
